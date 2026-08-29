@@ -1,2 +1,8 @@
 # local config (do not commit)
 config.js
+
+# dependencies
+node_modules/
+
+# lock files (keep package-lock.json for consistency)
+# package-lock.json is tracked to ensure consistent dependency resolution
