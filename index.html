@@ -252,7 +252,11 @@
         <!-- Load local config (config.js) to populate MAPS API key.
              Copy config.example.js -> config.js locally and fill MAPS_API_KEY.
              Do NOT commit config.js. -->
-        <script src="/config.js"></script>
+        <script>
+  window.__APP_CONFIG__ = {
+    MAPS_API_KEY: ''
+  };
+</script>
         <script>
           (function(){
             function setMap(frameId, query, fallback){
@@ -289,5 +293,12 @@
         if (e.target === modal) closeModal();
     }
 </script>
+
+<!-- Vercel Speed Insights -->
+<script>
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+</script>
+<script defer src="/_vercel/speed-insights/script.js"></script>
+
 </body>
 </html>
