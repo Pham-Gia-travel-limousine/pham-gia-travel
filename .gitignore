@@ -1,2 +1,5 @@
 # local config (do not commit)
 config.js
+
+# Dependencies
+node_modules/
