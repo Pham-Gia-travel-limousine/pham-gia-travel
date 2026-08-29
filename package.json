@@ -1,0 +1,17 @@
+{
+  "name": "pham-gia-travel",
+  "version": "1.0.0",
+  "description": "Du Lịch Đường Dài Travel - Thuê Xe Du Lịch Chất Lượng & Giá Rẻ",
+  "main": "index.html",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "keywords": ["travel", "rental", "car", "vietnam"],
+  "author": "Du Lịch Đường Dài Travel",
+  "license": "SEE LICENSE IN LICENSE",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}
