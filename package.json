@@ -1,0 +1,24 @@
+{
+  "name": "pham-gia-travel",
+  "version": "1.0.0",
+  "description": "Website thuê xe du lịch & Limousine VIP - Phạm Gia Travel",
+  "main": "build.js",
+  "scripts": {
+    "build": "node build.js",
+    "test": "echo \"No tests specified\""
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pham-Gia-travel-limousine/pham-gia-travel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pham-Gia-travel-limousine/pham-gia-travel/issues"
+  },
+  "homepage": "https://github.com/Pham-Gia-travel-limousine/pham-gia-travel#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
